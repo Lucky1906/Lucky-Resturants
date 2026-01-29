@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucky Restaurants | More than just a café</title>
+
+    <!-- Fonts: Inter for clean minimalist look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons: Material Symbols -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">LUCKY RESTAURANTS</a>
+            <nav class="nav">
+                <a href="#story" class="nav-link">Story</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#details" class="nav-link">Details</a>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+1234567890" class="btn-text"><span class="material-symbols-outlined">call</span> Call
+                    Us</a>
+                <a href="#reserve" class="btn btn-black">Reserve Table <span
+                        class="material-symbols-outlined">arrow_forward</span></a>
+            </div>
+            <button class="mobile-menu-btn">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- New Split Hero Section -->
+    <section class="section-hero-split">
+        <div class="container hero-container-split">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="material-symbols-outlined star-icon">star</span>
+                    <span>4.9 Star Rating (27 Reviews)</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Restaurant <br>
+                    <span class="font-serif italic">Lucky Restaurants</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Where great coffee and homemade flavors bring people together. Open 24 hours.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#reserve" class="btn btn-primary-teal">
+                        <span class="material-symbols-outlined">calendar_today</span>
+                        Reserve Now
+                    </a>
+                    <a href="#menu" class="btn btn-outline-teal">
+                        View Menu
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="hero-img" style="background-image: url('assets/hero-modern.jpg');"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="section-features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-symbols-outlined">bakery_dining</span></div>
+                    <h3>Coffee & Desserts</h3>
+                    <p>Expertly brewed coffee specialties and homemade sweet treats perfect for any time of day.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-symbols-outlined">groups</span></div>
+                    <h3>Family Friendly</h3>
+                    <p>A welcoming environment for groups, solo diners, and families. Spacious and comfortable.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-symbols-outlined">schedule</span></div>
+                    <h3>Always Open</h3>
+                    <p>From breakfast to late-night cravings, we are here 24 hours a day to serve you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Gallery (Bento) -->
+    <section class="section-specialties">
+        <div class="container-fluid">
+            <!-- Row 1 -->
+            <div class="specialty-row">
+                <div class="specialty-image" style="background-image: url('assets/coffee-art.jpg');"></div>
+                <div class="specialty-content bg-dark">
+                    <div class="specialty-icon text-orange"><span class="material-symbols-outlined">coffee_maker</span>
+                    </div>
+                    <h3>Coffee Specialties</h3>
+                    <p>Hand-crafted lattes, espressos, and cold brews using premium beans.</p>
+                </div>
+            </div>
+            <!-- Row 2 -->
+            <div class="specialty-row reverse">
+                <div class="specialty-image" style="background-image: url('assets/dessert.jpg');"></div>
+                <div class="specialty-content bg-dark">
+                    <div class="specialty-icon text-orange"><span class="material-symbols-outlined">cake</span></div>
+                    <h3>Homemade Desserts</h3>
+                    <p>Freshly baked cakes, pastries, and sweet treats made daily in-house.</p>
+                </div>
+            </div>
+            <!-- Row 3 -->
+            <div class="specialty-row">
+                <div class="specialty-image" style="background-image: url('assets/small-plates.jpg');"></div>
+                <div class="specialty-content bg-dark">
+                    <div class="specialty-icon text-orange"><span class="material-symbols-outlined">restaurant</span>
+                    </div>
+                    <h3>Quick Bites & Small Plates</h3>
+                    <p>Savory options ideal for a quick lunch or a relaxed dinner.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section (Dark) -->
+    <section id="menu" class="section-menu bg-dark">
+        <div class="container">
+            <div class="menu-header">
+                <h2 class="section-title text-white">Our Menu</h2>
+                <p class="section-subtitle text-gray">Comfort food, small plates, and artisanal coffee.</p>
+
+                <div class="menu-filters">
+                    <button class="filter-btn active">Breakfast</button>
+                    <button class="filter-btn">Lunch</button>
+                    <button class="filter-btn">Dinner</button>
+                </div>
+            </div>
+
+            <!-- We will populate this grid dynamically or statically, keeping it simple for now -->
+            <div class="menu-grid">
+                <!-- Breakfast Item -->
+                <div class="menu-item-card">
+                    <div class="menu-img" style="background-image: url('assets/pancakes.jpg');"></div>
+                    <div class="menu-info">
+                        <div class="menu-tags"><span class="tag">Vegetarian</span></div>
+                        <h3>Classic Pancakes</h3>
+                        <p>Fluffy buttermilk pancakes with maple syrup.</p>
+                        <div class="menu-action">
+                            <span class="price">$12.00</span>
+                            <button class="btn-add"><span class="material-symbols-outlined">add</span></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- More items can be added here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Details & Amenities -->
+    <section id="details" class="section-details">
+        <div class="container">
+            <h2 class="section-title mb-large">Details & Amenities</h2>
+            <div class="details-layout">
+                <div class="details-info">
+                    <div class="info-group">
+                        <div class="info-icon"><span class="material-symbols-outlined">location_on</span></div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Lucky Street, Downtown District, Cityville, ST 12345</p>
+                        </div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-icon"><span class="material-symbols-outlined">schedule</span></div>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Open 24 Hours, Daily</p>
+                        </div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-icon"><span class="material-symbols-outlined">credit_card</span></div>
+                        <div>
+                            <h4>Payments</h4>
+                            <p>Cash & Debit Cards Accepted</p>
+                        </div>
+                    </div>
+                    <div class="info-group">
+                        <div class="info-icon"><span class="material-symbols-outlined">directions_car</span></div>
+                        <div>
+                            <h4>Parking</h4>
+                            <p>Free parking lot & street parking available.</p>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"A hidden gem! The atmosphere is incredibly cozy and the coffee is top tier. Love that it's
+                            open late."</p>
+                        <a href="#" class="link-underline">Visit us on Facebook</a>
+                    </div>
+                </div>
+
+                <div class="details-map">
+                    <!-- Placeholder for Map -->
+                    <div class="map-placeholder">
+                        <span class="material-symbols-outlined">map</span>
+                        <p>Interactive Map Component</p>
+                        <button class="btn btn-black mt-small">Get Directions</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer bg-dark text-white">
+        <div class="container footer-content">
+            <p>&copy; 2026 Lucky Restaurants. All rights reserved.</p>
+            <div class="footer-badge">
+                Made in Aura Style
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
